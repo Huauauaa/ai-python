@@ -1,0 +1,10 @@
+.venv/
+.env
+__pycache__/
+.pytest_cache/
+*.pyc
+tests/
+docker/
+.git/
+README.md
+start.sh
